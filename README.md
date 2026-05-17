@@ -26,7 +26,7 @@ BTW Streamlit is an open-source Python library and framework that enables users 
 
 ## Project Structure
 
-```text
+```
 list-compare-streamlit/
 ├── app.py
 ├── README.md
@@ -34,12 +34,11 @@ list-compare-streamlit/
 ├── requirements.txt
 └── tests/
     └── test_app.py
-
+```
 
 ------------------------------------------------------------------------------
-
 ## How to run?
-`streamlit run app.py`
+```streamlit run app.py```
 
 ## Running unit tests
-`python -m pytest -v`
+```python -m pytest -v```
